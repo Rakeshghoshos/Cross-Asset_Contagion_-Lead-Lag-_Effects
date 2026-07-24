@@ -1,0 +1,15 @@
+# Core numerics
+numpy>=1.26,<2.2
+polars>=1.0
+
+# Deep learning
+torch>=2.2
+
+# Graph neural networks (install matching your torch/CUDA build)
+torch-geometric>=2.5
+
+# Metrics / stats
+scipy>=1.11
+
+# CLI
+click>=8.1
